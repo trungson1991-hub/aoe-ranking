@@ -55,9 +55,14 @@ jobs:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
         run: node scripts/compute.mjs
 
+      # Ghim đúng bản Flutter đang dùng ở máy dev. Để "stable" trơn thì CI tự
+      # nhảy lên bản mới nhất (vd 3.50 đánh dấu package:flutter/material.dart là
+      # deprecated) -> flutter analyze báo info -> exit 1 -> cả job đỏ, web không
+      # deploy. Muốn lên Flutter mới: nâng ở máy, analyze+test xanh rồi sửa số này.
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
+          flutter-version: '3.47.7'
 
       - name: Cài dependency
         run: cd app && flutter pub get

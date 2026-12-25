@@ -1,9 +1,9 @@
 {
-  "updated_at": 1798178102,
-  "start_epoch": 1782366894,
+  "updated_at": 1798206003,
+  "start_epoch": 1782394795,
   "window_months": 6,
-  "total_matches": 1086,
-  "internal_matches": 422,
+  "total_matches": 1085,
+  "internal_matches": 421,
   "members": [
     {
       "user_uuid": "d6c14b8e-d651-49c6-8287-5a069fe7edbc",
@@ -14,9 +14,9 @@
       "effect_url": "https://cdn-data.gtvplus.vn/store/item/image/1140/11400039/11400039_aaef0d0e-3101-421f-a752-5180dfdb6f4b.png",
       "last_played": 1794980232,
       "total": {
-        "elo": 1186,
-        "games": 175,
-        "wins": 97,
+        "elo": 1185,
+        "games": 174,
+        "wins": 96,
         "losses": 78
       },
       "modes": {
@@ -39,9 +39,9 @@
           "losses": 8
         },
         "4v4": {
-          "elo": 1065,
-          "games": 46,
-          "wins": 25,
+          "elo": 1055,
+          "games": 45,
+          "wins": 24,
           "losses": 21
         }
       }
@@ -52,9 +52,9 @@
       "avatar_url": "https://cdn-data.gtvplus.vn/avatar/avatar_001.png",
       "last_played": 1792926367,
       "total": {
-        "elo": 795,
-        "games": 175,
-        "wins": 71,
+        "elo": 794,
+        "games": 174,
+        "wins": 70,
         "losses": 104
       },
       "modes": {
@@ -77,9 +77,9 @@
           "losses": 13
         },
         "4v4": {
-          "elo": 943,
-          "games": 50,
-          "wins": 26,
+          "elo": 940,
+          "games": 49,
+          "wins": 25,
           "losses": 24
         }
       }
@@ -115,7 +115,7 @@
           "losses": 10
         },
         "4v4": {
-          "elo": 1130,
+          "elo": 1129,
           "games": 47,
           "wins": 24,
           "losses": 23
@@ -128,9 +128,9 @@
       "avatar_url": "https://cdn-data.gtvplus.vn/avatar/avatar_006.png",
       "last_played": 1795690688,
       "total": {
-        "elo": 1005,
-        "games": 216,
-        "wins": 112,
+        "elo": 1006,
+        "games": 215,
+        "wins": 111,
         "losses": 104
       },
       "modes": {
@@ -153,9 +153,9 @@
           "losses": 13
         },
         "4v4": {
-          "elo": 1042,
-          "games": 46,
-          "wins": 27,
+          "elo": 1037,
+          "games": 45,
+          "wins": 26,
           "losses": 19
         }
       }
@@ -168,9 +168,9 @@
       "last_played": 1792843530,
       "total": {
         "elo": 819,
-        "games": 166,
+        "games": 165,
         "wins": 80,
-        "losses": 86
+        "losses": 85
       },
       "modes": {
         "1v1": {
@@ -192,10 +192,10 @@
           "losses": 16
         },
         "4v4": {
-          "elo": 942,
-          "games": 38,
+          "elo": 945,
+          "games": 37,
           "wins": 18,
-          "losses": 20
+          "losses": 19
         }
       }
     },
@@ -205,10 +205,10 @@
       "avatar_url": "https://cdn-data.gtvplus.vn/store/item/image/1110/11100001/11100001_27c227dd-6d75-4181-90ad-6a95cfe8b82f.png",
       "last_played": 1796053618,
       "total": {
-        "elo": 908,
-        "games": 155,
+        "elo": 910,
+        "games": 154,
         "wins": 67,
-        "losses": 88
+        "losses": 87
       },
       "modes": {
         "1v1": {
@@ -230,10 +230,10 @@
           "losses": 16
         },
         "4v4": {
-          "elo": 953,
-          "games": 31,
+          "elo": 961,
+          "games": 30,
           "wins": 13,
-          "losses": 18
+          "losses": 17
         }
       }
     },
@@ -244,9 +244,9 @@
       "vip_frame_url": "https://cdn-data.gtvplus.vn/frameVIP/frame_017.png",
       "last_played": 1791291652,
       "total": {
-        "elo": 1037,
-        "games": 168,
-        "wins": 78,
+        "elo": 1035,
+        "games": 167,
+        "wins": 77,
         "losses": 90
       },
       "modes": {
@@ -269,9 +269,9 @@
           "losses": 10
         },
         "4v4": {
-          "elo": 996,
-          "games": 45,
-          "wins": 22,
+          "elo": 984,
+          "games": 44,
+          "wins": 21,
           "losses": 23
         }
       }
@@ -325,10 +325,10 @@
       "background_url": "https://cdn-data.gtvplus.vn/store/item/image/1130/11301311/11301311_b2b39951-c798-4c0a-843d-798fdf698989.png",
       "last_played": 1791544611,
       "total": {
-        "elo": 1136,
-        "games": 118,
+        "elo": 1133,
+        "games": 117,
         "wins": 63,
-        "losses": 55
+        "losses": 54
       },
       "modes": {
         "1v1": {
@@ -350,10 +350,10 @@
           "losses": 0
         },
         "4v4": {
-          "elo": 988,
-          "games": 40,
+          "elo": 990,
+          "games": 39,
           "wins": 16,
-          "losses": 24
+          "losses": 23
         }
       }
     },
@@ -364,10 +364,10 @@
       "vip_frame_url": "https://cdn-data.gtvplus.vn/store/item/image/1120/11200219/11200219_95d72e94-f43f-4104-9b9e-a3b7091197fd.png",
       "last_played": 1790834599,
       "total": {
-        "elo": 911,
-        "games": 74,
+        "elo": 914,
+        "games": 73,
         "wins": 36,
-        "losses": 38
+        "losses": 37
       },
       "modes": {
         "1v1": {
@@ -389,10 +389,10 @@
           "losses": 0
         },
         "4v4": {
-          "elo": 920,
-          "games": 11,
+          "elo": 932,
+          "games": 10,
           "wins": 3,
-          "losses": 8
+          "losses": 7
         }
       }
     },
